@@ -1,4 +1,4 @@
-
+![[
 ***INGREDIENTS***:
 1 jar (approx. 540–570 g / 19 oz) cooked garbanzo beans (yields about 1 ½ cups / 350–400 g drained)
 ⅓ cup (80 ml) good-quality tahini, well-stirred
@@ -30,3 +30,4 @@ Add the drained chickpeas to the food processor. Blend continuously for 2 to 3 m
 Aerate with ice water
 Add 1 tablespoon at a time
 With the food processor running, slowly drizzle in 2 tablespoons of ice-cold water. Let it blend for a full minute until the hummus turns noticeably lighter in color and airy. Add a third or fourth tablespoon of ice water if needed until it reaches a soft, spoonable consistency (it will thicken slightly as it chills).
+]]
